@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    background-color: #fdfdfd;
+    margin: 0;
+}
+.header{
+    box-sizing: border-box;
+    height: 180px;
+    background-color: #3b0455;
+    border-radius: 5px;
+    padding: 20px
+}
+.header h1{
+    color: #fdfdfd;
+    font-size: 20px;
+}
+.form-container{
+    width: 60%;
+    margin: 10px auto;
+    justify-content: center;
+    position: relative;
+    top: -60px;
+    background-color: #fdfdfd;
+    padding: 20px;
+    
+}
+.form-header{
+    text-align: center;
+    height: 45px;
+}
+.form-header p {
+    text-transform: uppercase;
+    font-weight: 100;
+    color: #3b0455;
+    border-bottom: 2px solid #3b0455;
+    display: inline-block;
+    padding-bottom: 5px 
+}
+.input-box{
+    padding: 15px;
+    margin-bottom: 10px;
+}
+.head-tittle{
+    margin: 10px;
+}
+.head-tittle p{
+    margin-top: 20px;
+}
+.block{
+    display: block;
+}
+.requiered-box{
+    color: #d4180b;
+}
+label{
+    margin-bottom: 10px;
+}
+input[type=text],
+input[type=number],
+input[type=date]{
+    width: 400px;
+}
+.radio{
+    display: inline-block;
+}
+.radio1{
+    padding: 10px;
+}
+.option p{
+    padding: 15px;
+}
+.input-checkbox{
+    display: inline-block;
+    padding: 0 10px;
+}
+.input-checkbox2{
+    margin-left: 10px;
+}
+.file{
+    display: block;
+    padding: 10px 0;
+}
+.Bottom{
+    width: 150px;
+    height: 70px;
+    color: #fdfdfd;
+    background-color: #3b0455;
+    border: transparent;
+    transition: 0.5s;
+    text-transform: uppercase;
+}
+.Bottom:hover{
+    color: #3b0455;
+    background-color: #fdfdfd;
+    border: #3b0455 solid 1px;
+    cursor: pointer;
+}
+
+

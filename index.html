@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda seu carro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Cadastre seu veiculo para vender</h1>
+        </div>
+                <form>
+                  <div class="form-container">
+                        <div class="form-header">
+                            <p>Formulário</p>
+                        </div>
+                            <div class="head-tittle">
+                                <h1>Venda fácil seu carro</h1>
+                                <p>Descreva as caracteristicas e marque as opcionais que ele possui</p>
+                            </div>
+                            <div class="input-box">
+                                <label for="title">Título do anúncio<span class="requiered-box">*</span></label>
+                                <input type="text" name="title" class="block" required placeholder="Insira o Título do produto">
+                            </div>
+                            <div class="input-box">
+                                <label for="price">Preço do carro<span class="requiered-box">*</span></label>
+                                <input type="text" name="price" class="block" required placeholder="Insira o preço do produto">
+                            </div>
+                            <div class="input-box">
+                                <label for="description">Descrição:</label>
+                                <textarea name="description" id="description" class="block" required placeholder="Descreva o produto"></textarea>
+                            </div>
+                            <div class="input-box">
+                                <label for="marca">Marca do carro<span class="requiered-box">*</span></label>
+                                <input type="text" name="marca" class="block" required placeholder="Insira a marca do produto">
+                            </div>
+                            <div class="input-box">
+                                <label for="model">Modelo do carro<span class="requiered-box">*</span></label>
+                                <input type="text" name="model" class="block" required placeholder="Insira o modelo do produto">
+                            </div>
+                            <div class="input-box">
+                                <label for="km">kilômetragem do carro<span class="requiered-box">*</span></label>
+                                <input type="number" name="km" class="block" required placeholder="Insira a kilômetragem do produto">
+                            </div>
+                            <div class="input-box">
+                                <label for="date">Data de compra do carro<span class="requiered-box">*</span></label>
+                                <input type="date" name="date" class="block" required placeholder="Insira a data de compra do produto">
+                            </div>
+                            <div class="input-box">
+                                 <label>Câmbio do carro: <span class="requiered-box">*</span></label>
+                               <div class="radio1">   
+                                    <div class="radio">
+                                        <input type="radio" 
+                                        name="cambio"
+                                        id="Manual">
+                                        
+                                        <label for="manual">Manual</label>
+                                    </div>
+                                    <div class="radio">
+                                        <input type="radio"
+                                        name="cambio"
+                                        id="automatic">
+                                        <label for="automatic">Automático</label>
+                                    </div>  
+                            </div>
+                             </div>
+                             <div class="option">
+                                <p>Opcionais</p>
+                             </div>
+                             
+                            <div class="input-checkbox">
+                                <div class="check-box">
+                                    <input type="checkbox" name="airbag" id="airbag">
+                                    <label for="airbag">Airbag</label>
+                                </div>
+                                <div class="checkbox">
+                                        <input type="checkbox" name="alarm" id="alarm">
+                                        <label for="alarm">Alarme</label>
+                                </div>
+                                <div class="checkbox">
+                                    <input type="checkbox" name="ar" id="ar">
+                                    <label for="ar">Ar condicionado</label>
+                                </div> 
+                                <div class="checkbox">
+                                    <input type="checkbox" name="reverse-camera" id="reverse-camera">
+                                    <label for="reverse-camera">Câmera de ré</label>
+                                </div>  
+                            </div>
+                            <div class="input-checkbox">
+                                <div class="input-checkbox2">
+                                    <div class="checkbox">
+                                    <input type="checkbox" name="assist" id="assist">
+                                    <label for="assist">Assistente de pista</label>
+                                </div>
+                                <div class="checkbox">
+                                    <input type="checkbox" name="keyless" id="keyless">
+                                    <label for="keyless">Partida keyless</label>
+                                </div>
+                                <div class="checkbox">
+                                    <input type="checkbox" name="integration" id="integration">
+                                    <label for="integration">Integração com celular</label>
+                                </div>
+                                <div class="checkbox">
+                                    <input type="checkbox" name="couro" id="couro">
+                                    <label for="couro">Banco de couro</label>
+                                </div>
+                                </div>
+                            </div>
+                             
+                            <div class="file">
+                                <div class="input-box">
+                                <Label for="file">Fotos do carro <span class="requiered-box">*</span></Label>
+                                <input type="file" name="file" id="file" class="file">
+                            </div>
+                            </div>
+                            <input type="submit" value="Enviar" class="Bottom">
+                    </div>
+            </form>
+    </div>
+</body>
+</html>
